@@ -8,6 +8,8 @@ Para começar, vou listar alguns links importantes:
 [Site Oficial de Guias](https://spring.io/guides)
 [Building a RESTful Web Service](https://spring.io/guides/gs/rest-service)
 
+## Criando o Projeto
+
 Vamos inicializar o projeto usando o [Spring Initializr](https://start.spring.io), criando um projeto com a seguinte configuração.
 
 - **Project**: Maven Project
@@ -16,3 +18,8 @@ Vamos inicializar o projeto usando o [Spring Initializr](https://start.spring.io
 - **Project Metadata / Packaging**: War
 - **Project Metadata / Java Version**: 8
 - **Dependencies** : Web, JPA, H2, Thymeleaf
+
+
+Após a criação do projeto eles deve ficar como na branch [topicos/t1/p1](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t1/p1)
+
+Siga para o próximo tópico: [Primeira Entidade](https://github.com/douglasfernandesjr/papSpringBoot/wiki/01_primeiraentidade)
