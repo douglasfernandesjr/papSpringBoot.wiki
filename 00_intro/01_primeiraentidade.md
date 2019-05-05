@@ -3,7 +3,7 @@
 Nosso primeiro passo será criar uma entidade simples para o cadastro de clientes.
 Começamos este passo na branch [topicos/t1/p1](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t1/p1), e vamos concluir na branch [topicos/t2/p1](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t2/p1).
 
-Passo a Passo:
+## Passo a Passo:
 1. Criar a package: _com.example.demo.model.entities_
 2. Dentro da package criada, criem uma nova classe _Client_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t2/p1/demo/src/main/java/com/example/demo/model/entities/Client.java)
 3. Criar uma nova package: _com.example.demo.repository_
