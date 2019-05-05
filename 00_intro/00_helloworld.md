@@ -20,6 +20,8 @@ Vamos inicializar o projeto usando o [Spring Initializr](https://start.spring.io
 - **Dependencies** : Web, JPA, H2, Thymeleaf
 
 
-Após a criação do projeto eles deve ficar como na branch [topicos/t1/p1](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t1/p1)
+Após a criação do projeto ele deve ficar como na branch [topicos/t1/p1](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t1/p1)
+
+[H2](https://www.h2database.com/html/main.html) é um _in-memory database_, vamos utilizar para conseguir fazer os exemplos sem exigir a instalação de um banco de dados específico. 
 
 Siga para o próximo tópico: [Primeira Entidade](https://github.com/douglasfernandesjr/papSpringBoot/wiki/01_primeiraentidade)
