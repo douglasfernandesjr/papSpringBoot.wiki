@@ -17,7 +17,7 @@ Começamos este passo na branch [topicos/t2/p1](https://github.com/douglasfernan
 
 3. Dentro da pasta _resources/templates_, vamos criar  os templates html.
 -  criar o arquivo HTML: client.html. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t3/p1/demo/src/main/resources/templates/client.html)
--  criar o template: clientAdd [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t3/p1/demo/src/main/resources/templates/clientAdd.html)
+-  criar o arquivo HTML: clientAdd [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t3/p1/demo/src/main/resources/templates/clientAdd.html)
 
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t2/p1...topicos/t3/p1)
 
