@@ -1,4 +1,4 @@
-# Primeira Entidade!
+# Primeira Página!
 
 Agora vamos criar uma página de cadastro e  uma página de listagem simples, para nossa entidade Cliente.
 
@@ -16,8 +16,8 @@ Começamos este passo na branch [topicos/t2/p1](https://github.com/douglasfernan
 -  Dentro da package criada, criem uma nova classe _ClientController_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t3/p1/demo/src/main/java/com/example/demo/controller/ClientController.java).
 
 3. Dentro da pasta _resources/templates_, vamos criar  os templates html.
--  criar o arquivo HTML: client.html. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t3/p1/demo/src/main/resources/templates/client.html)
--  criar o arquivo HTML: clientAdd [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t3/p1/demo/src/main/resources/templates/clientAdd.html)
+-  criar o arquivo HTML: client.html [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t3/p1/demo/src/main/resources/templates/client.html)
+-  criar o arquivo HTML: clientAdd.html [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t3/p1/demo/src/main/resources/templates/clientAdd.html)
 
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t2/p1...topicos/t3/p1)
 

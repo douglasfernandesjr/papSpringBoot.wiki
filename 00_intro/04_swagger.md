@@ -1,6 +1,4 @@
-# Primeira Entidade!
-
-Agora vamos criar uma serviço REST para manipular o nosso cadastro.
+# Configurando o Swagger!
 
 Começamos este passo na branch [topicos/t4/p1](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t4/p1), e vamos concluir na branch [topicos/t5/p1](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t5/p1).
 

@@ -1,4 +1,4 @@
-# Primeira Entidade!
+# Primeiro REST!
 
 Agora vamos criar uma serviço REST para manipular o nosso cadastro.
 
