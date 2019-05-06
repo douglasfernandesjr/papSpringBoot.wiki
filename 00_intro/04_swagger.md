@@ -5,7 +5,7 @@ Começamos este passo na branch [topicos/t4/p1](https://github.com/douglasfernan
 ## Passo a Passo:
 1. Vamos editar o arquivo pom.xml, para adicionar duas novas dependencias
 ```
-	<dependency>
+	    <dependency>
 			<groupId>io.springfox</groupId>
 			<artifactId>springfox-swagger2</artifactId>
 			<version>2.9.2</version>
