@@ -17,7 +17,7 @@ Começamos este passo na branch [topicos/t4/p1](https://github.com/douglasfernan
 			<version>2.8.0</version>
 		</dependency>
 ```
-2. Dentro da package _com.example.demo.configuration_, criem uma nova classe _SwaggerConfig_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t4/p1/demo/src/main/java/com/example/demo/configuration/SwaggerConfig.java).
+2. Dentro da package _com.example.demo.configuration_, criem uma nova classe _SwaggerConfig_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t5/p1/demo/src/main/java/com/example/demo/configuration/SwaggerConfig.java).
 
 
 
