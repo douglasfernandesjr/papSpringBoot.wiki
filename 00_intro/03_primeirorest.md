@@ -18,4 +18,4 @@ Começamos este passo na branch [topicos/t3/p1](https://github.com/douglasfernan
 
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t3/p1...topicos/t4/p1)
 
-Siga para o próximo tópico: [Primeiro Rest](https://github.com/douglasfernandesjr/papSpringBoot/wiki/04_swagger)
+Siga para o próximo tópico: [Swagger](https://github.com/douglasfernandesjr/papSpringBoot/wiki/04_swagger)

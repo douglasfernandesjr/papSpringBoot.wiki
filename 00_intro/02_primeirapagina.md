@@ -21,4 +21,4 @@ Começamos este passo na branch [topicos/t2/p1](https://github.com/douglasfernan
 
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t2/p1...topicos/t3/p1)
 
-Siga para o próximo tópico: [Primeira Página](https://github.com/douglasfernandesjr/papSpringBoot/wiki/03_primeirorest)
+Siga para o próximo tópico: [Primeiro REST](https://github.com/douglasfernandesjr/papSpringBoot/wiki/03_primeirorest)

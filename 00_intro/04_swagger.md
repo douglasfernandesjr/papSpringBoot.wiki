@@ -19,6 +19,7 @@ Começamos este passo na branch [topicos/t4/p1](https://github.com/douglasfernan
 ```
 2. Dentro da package _com.example.demo.configuration_, criem uma nova classe _SwaggerConfig_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t5/p1/demo/src/main/java/com/example/demo/configuration/SwaggerConfig.java).
 
+3. Acessem [http://localhost:8080/swagger-ui.html](http://localhost:8080/swagger-ui.html)
 
 
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t4/p1...topicos/t5/p1)
