@@ -6,3 +6,5 @@
 4. [Primeiro Rest](https://github.com/douglasfernandesjr/papSpringBoot/wiki/03_primeirorest)
 5. [Swagger](https://github.com/douglasfernandesjr/papSpringBoot/wiki/04_swagger)
 ## Spring Security
+6. [Spring Security](https://github.com/douglasfernandesjr/papSpringBoot/wiki/05_introsecurity)
+7. [Security em API REST](https://github.com/douglasfernandesjr/papSpringBoot/wiki/06_restsecurity)
