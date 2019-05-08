@@ -19,7 +19,7 @@ Vamos começar pela estrutura de cadastro de usuários, criandos os modelos, o r
 Branch final [topicos/t7/p1](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t7/p1).
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t6/p1...topicos/t7/p1)
 
-##Passo a Passo 2
+## Passo a Passo 2
 Neste ponto, caso tentem acessar a aplicação ela irá exibir a tela de login padrão do spring boot. Vamos então configurar a autenticação da aplicação para exibir uma tela de cadastro de usuários, e permitir o acesso ao swagger sem autenticação. 
 
 1. Criar a package: _com.example.demo.security.config_.
@@ -32,7 +32,7 @@ Neste ponto, caso tentem acessar a aplicação ela irá exibir a tela de login p
 Branch final [topicos/t7/p2](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t7/p2).
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t7/p1...topicos/t7/p2)
 
-##Passo a Passo 3
+## Passo a Passo 3
 
 Agora vamos configurar a estrutura de autenticação, usando um autenticador próprio.
 
