@@ -36,10 +36,10 @@ Para ver as alterações completas [DIFF das alterações](https://github.com/do
 
 Agora vamos configurar a estrutura de autenticação, usando um autenticador próprio.
 
-1. Dentro da package _com.example.demo.model.request_, crie uma nova classe _LoginRequest_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t7/p3/demo/src/main/java/com/example/demo/model/request/UserCreateRequest.java).
+1. Dentro da package _com.example.demo.model.request_, crie uma nova classe _LoginRequest_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t7/p3/demo/src/main/java/com/example/demo/model/request/LoginRequest.java).
 2. Criar a package: _com.example.demo.security.service_.
-3. Dentro da package _com.example.demo.security.service_, crie uma nova classe _AuthProviderService_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t7/p3/demo/src/main/java/com/example/demo/security/config/AuthProviderService.java).
-4. Dentro da package _com.example.demo.security.service_, crie uma nova classe _TokenAuthenticationService_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t7/p3/demo/src/main/java/com/example/demo/security/config/TokenAuthenticationService.java).
+3. Dentro da package _com.example.demo.security.service_, crie uma nova classe _AuthProviderService_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t7/p3/demo/src/main/java/com/example/demo/security/service/AuthProviderService.java).
+4. Dentro da package _com.example.demo.security.service_, crie uma nova classe _TokenAuthenticationService_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t7/p3/demo/src/main/java/com/example/demo/security/service/TokenAuthenticationService.java).
 5. Criar a package: _com.example.demo.security.filters_.
 6. Dentro da package _com.example.demo.security.filters_, crie uma nova classe _JWTAuthenticationFilter_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t7/p3/demo/src/main/java/com/example/demo/security/filters/JWTAuthenticationFilter.java).
 7. Dentro da package _com.example.demo.security.filters_, crie uma nova classe _JWTLoginFilter_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t7/p3/demo/src/main/java/com/example/demo/security/filters/JWTLoginFilter.java).
