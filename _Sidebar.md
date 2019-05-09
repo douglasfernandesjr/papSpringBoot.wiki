@@ -8,3 +8,5 @@
 ## Spring Security
 6. [Spring Security](https://github.com/douglasfernandesjr/papSpringBoot/wiki/05_introsecurity)
 7. [Security em API REST](https://github.com/douglasfernandesjr/papSpringBoot/wiki/06_restsecurity)
+## REST
+6. [Validação em REST](https://github.com/douglasfernandesjr/papSpringBoot/wiki/05_introsecurity)
