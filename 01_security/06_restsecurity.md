@@ -48,3 +48,4 @@ Agora vamos configurar a estrutura de autenticação, usando um autenticador pr�
 Branch final [topicos/t7/p3](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t7/p3).
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t7/p2...topicos/t7/p3)
 
+Siga para o próximo tópico: [Validação em REST](https://github.com/douglasfernandesjr/papSpringBoot/wiki/07_restvalidation)
