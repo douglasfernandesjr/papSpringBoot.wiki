@@ -43,10 +43,10 @@ Começamos este passo na branch [topicos/t9/p1](https://github.com/douglasfernan
             <scope>test</scope>
         </dependency>
 ```
-[Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t9/p1/demo/pom.xml).
+[DIFF final](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t8/p3...topicos/t9/p1#diff-ccc2febc9b7f61dc3245e949678d33cb) [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t9/p1/demo/pom.xml).
 
-2. Altere o arquivo _ApiClientController_, para corrigir o retorno da API. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t9/p1/demo/src/main/java/com/example/demo/controller/ApiClientController.java).
-3. Altere o arquivo _TokenAuthenticationService_, para separar o metódo de criação de tokens. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t9/p1/demo/src/main/java/com/example/demo/security/service/TokenAuthenticationService.java).
+2. Altere o arquivo _ApiClientController_, para corrigir o retorno da API. [DIFF final](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t8/p3...topicos/t9/p1#diff-ccc2febc9b7f61dc3245e949678d33cb) [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t9/p1/demo/src/main/java/com/example/demo/controller/ApiClientController.java).
+3. Altere o arquivo _TokenAuthenticationService_, para separar o metódo de criação de tokens. [DIFF final](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t8/p3...topicos/t9/p1#diff-52e7db46aace88b4c5b84977209417e1) [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t9/p1/demo/src/main/java/com/example/demo/security/service/TokenAuthenticationService.java) .
 4. A partir deste ponto todas as alterações serão dentro da para _test_.
 5. Altere o arquivo _DemoApplicationTests.java_ [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t9/p1/demo/test/main/java/com/example/demo/DemoApplicationTests.java).
 6.  Criar a package: _com.example.demo.controller_.
