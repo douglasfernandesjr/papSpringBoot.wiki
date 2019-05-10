@@ -43,7 +43,7 @@ Começamos este passo na branch [topicos/t9/p1](https://github.com/douglasfernan
             <scope>test</scope>
         </dependency>
 ```
-[Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t8/demo/pom.xml).
+[Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t9/p1/demo/pom.xml).
 
 2. Altere o arquivo _ApiClientController_, para corrigir o retorno da API. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t9/p1/demo/src/main/java/com/example/demo/controller/ApiClientController.java).
 3. Altere o arquivo _TokenAuthenticationService_, para separar o metódo de criação de tokens. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t9/p1/demo/src/main/java/com/example/demo/security/service/TokenAuthenticationService.java).
