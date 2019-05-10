@@ -50,25 +50,12 @@ Começamos este passo na branch [topicos/t9/p1](https://github.com/douglasfernan
 4. A partir deste ponto todas as alterações serão dentro da para _test_.
 5. Altere o arquivo _DemoApplicationTests.java_ [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t9/p1/demo/test/main/java/com/example/demo/DemoApplicationTests.java).
 6.  Criar a package: _com.example.demo.controller_.
-7.  Dentro da package _com.example.demo.controller_, criem uma nova classe _ClientController_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t9/p1/demo/test/main/java/com/example/demo/controller/DemoApplicationTests.java).
-6.  Criar a package: _com.example.demo.controller_.
-7.  Dentro da package _com.example.demo.controller_, criem uma nova classe _ClientController_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t9/p1/demo/test/main/java/com/example/demo/controller/DemoApplicationTests.java).
+7.  Dentro da package _com.example.demo.controller_, criem uma nova classe _ApiClientControllerTest_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t9/p1/demo/test/main/java/com/example/demo/controller/ApiClientControllerTest.java).
+8.  Criar a package: _com.example.demo.fixture_.
+9.  Dentro da package _com.example.demo.fixture_, criem uma nova classe _ClientCreateTemplateLoader_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t9/p1/demo/test/main/java/com/example/demo/fixture/ClientCreateTemplateLoader.java).
+10.  Dentro da package _com.example.demo.fixture_, criem uma nova classe _FixtureLoader_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t9/p1/demo/test/main/java/com/example/demo/fixture/FixtureLoader.java).
+11.  Criar a package: _com.example.demo.service_.
+12.  Dentro da package _com.example.demo.service_, criem uma nova classe _TokenProvider_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t9/p1/demo/test/main/java/com/example/demo/service/TokenProvider.java).
 
-Terminar .... 
-  
 Branch final [topicos/t9/p1](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t9/p1).
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t8/p3...topicos/t9/p1)
-
-
-Siga para o próximo tópico: [Spring Security](https://github.com/douglasfernandesjr/papSpringBoot/wiki/08_resttests)
-  
-  
-        modified:   demo/pom.xml
-        modified:   demo/src/main/java/com/example/demo/controller/ApiClientController.java
-        modified:   demo/src/main/java/com/example/demo/security/service/TokenAuthenticationService.java
-
-        modified:   demo/src/test/java/com/example/demo/DemoApplicationTests.java
-        new file:   demo/src/test/java/com/example/demo/controller/ApiClientControllerTest.java
-        new file:   demo/src/test/java/com/example/demo/fixture/ClientCreateTemplateLoader.java
-        new file:   demo/src/test/java/com/example/demo/fixture/FixtureLoader.java
-        new file:   demo/src/test/java/com/example/demo/service/TokenProvider.java
