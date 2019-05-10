@@ -20,9 +20,9 @@ Para ver as alterações completas [DIFF das alterações](https://github.com/do
 Agora vamos fazer um validador customizado, para validar o campo phone do cadastro.
 
 1. Criar a package: _com.example.demo.model.validators_.
-2. Dentro da package _com.example.demo.model.validators_, crie uma nova @interface _Phone_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t8/p2/demo/src/main/java/com/example/demo/model/validators/Phone.java).
-3. Dentro da package _com.example.demo.model.validators_, crie uma nova classe _PhoneValidator_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t8/p2/demo/src/main/java/com/example/demo/model/validators/PhoneValidator.java).
-4. Atualize o modelo _ClientCreateRequest_, para adicionar a nova validação. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t8/p2/demo/src/main/java/com/example/demo/model/request/ClientCreateRequest.java).
+2. Dentro da package _com.example.demo.model.validators_, crie uma nova @interface _Phone_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t8/p3/demo/src/main/java/com/example/demo/model/validators/Phone.java).
+3. Dentro da package _com.example.demo.model.validators_, crie uma nova classe _PhoneValidator_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t8/p3/demo/src/main/java/com/example/demo/model/validators/PhoneValidator.java).
+4. Atualize o modelo _ClientCreateRequest_, para adicionar a nova validação. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t8/p3/demo/src/main/java/com/example/demo/model/request/ClientCreateRequest.java).
 
 Branch final [topicos/t8/p3](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t8/p3).
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t8/p2...topicos/t8/p3)
