@@ -52,10 +52,10 @@ Começamos este passo na branch [topicos/t9/p1](https://github.com/douglasfernan
 6.  Criar a package: _com.example.demo.controller_.
 7.  Dentro da package _com.example.demo.controller_, criem uma nova classe _ApiClientControllerTest_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t9/p1/demo/src/test/java/com/example/demo/controller/ApiClientControllerTest.java).
 8.  Criar a package: _com.example.demo.fixture_.
-9.  Dentro da package _com.example.demo.fixture_, criem uma nova classe _ClientCreateTemplateLoader_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t9/p1/demo/test/main/java/com/example/demo/fixture/ClientCreateTemplateLoader.java).
-10.  Dentro da package _com.example.demo.fixture_, criem uma nova classe _FixtureLoader_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t9/p1/demo/test/main/java/com/example/demo/fixture/FixtureLoader.java).
+9.  Dentro da package _com.example.demo.fixture_, criem uma nova classe _ClientCreateTemplateLoader_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t9/p1/demo/src/test/main/java/com/example/demo/fixture/ClientCreateTemplateLoader.java).
+10.  Dentro da package _com.example.demo.fixture_, criem uma nova classe _FixtureLoader_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t9/p1/demo/src/test/main/java/com/example/demo/fixture/FixtureLoader.java).
 11.  Criar a package: _com.example.demo.service_.
-12.  Dentro da package _com.example.demo.service_, criem uma nova classe _TokenProvider_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t9/p1/demo/test/main/java/com/example/demo/service/TokenProvider.java).
+12.  Dentro da package _com.example.demo.service_, criem uma nova classe _TokenProvider_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t9/p1/demo/src/test/main/java/com/example/demo/service/TokenProvider.java).
 
 Branch final [topicos/t9/p1](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t9/p1).
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t8/p3...topicos/t9/p1)
