@@ -11,7 +11,7 @@ Inicialmente foi feita uma limpeza no código para tira arquivos necessários, e
 ## Passo a Passo 1
 Para adicionar a validação simples, será necessário adicionar a _annotation_ _@Valid_ no parametro de entrada. Depois destas alterações, chamadas inválidas irão retornar um objeto padrão de erro especificando as pendências.
 
-1. Altere o controller _ApiClientController_, para adicionar _@Valid_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t8/p2/demo/src/main/java/com/example/demo/model/entities/User.java).
+1. Altere o controller _ApiClientController_, para adicionar _@Valid_. [DIFF alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t8/p1...topicos/t8/p2#diff-ccc2febc9b7f61dc3245e949678d33cb) [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t8/p2/demo/src/main/java/com/example/demo/controller/ApiClientController.java).
 
 Branch final [topicos/t8/p2](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t7/p1).
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t8/p1...topicos/t8/p2)
