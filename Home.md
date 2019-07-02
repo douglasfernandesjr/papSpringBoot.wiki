@@ -15,3 +15,6 @@ Bem Vindo(a) ao Passo a Passo Spring Boot!
 9. [Teste Automatizados](https://github.com/douglasfernandesjr/papSpringBoot/wiki/08_resttests)
 ## Data
 10. [Validação em REST](https://github.com/douglasfernandesjr/papSpringBoot/wiki/09_customquery)
+## Testes
+11. [Unit Test](https://github.com/douglasfernandesjr/papSpringBoot/wiki/10_unittest)
+12. [Integration Test](https://github.com/douglasfernandesjr/papSpringBoot/wiki/11_integrationtest)
