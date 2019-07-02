@@ -24,7 +24,7 @@ Agora vamos criar um teste unitário para validar um método customizado no repo
 2. Criar a package: _com.example.demo.unit.repository_.
 3. Dentro da package, Crie o arquivo  _ClientRepositoryUnitTest.java_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t11/p2/demo/src/test/java/com/example/demo/unit/repository/ClientRepositoryUnitTest.java)
 
-Branch final [topicos/t11/p1](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t11/p2).
+Branch final [topicos/t11/p2](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t11/p2).
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t11/p1...topicos/t11/p2)
 
 ## 3 - Unit Test Serviços
@@ -35,12 +35,6 @@ Agora vamos criar um teste unitário para validar uma classe de serviço
 2. Criar a package: _com.example.demo.unit.service_.
 3. Dentro da package, crie o Arquivo  _UserServiceUnitTest.java_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t11/p3/demo/src/test/java/com/example/demo/unit/service/UserServiceUnitTest.java)
 
-Branch final [topicos/t11/p1](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t11/p3).
+Branch final [topicos/t11/p3](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t11/p3).
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t11/p2...topicos/t11/p3)
 
-## 4 - Unit Test Controlers
-
-TODO - Mais detalhes e Passo a Passo
-
-Branch final [topicos/t11/p1](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t11/p4).
-Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t11/p3...topicos/t11/p4)
