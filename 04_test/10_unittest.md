@@ -1,6 +1,10 @@
 # Unit Test
 
+Começamos este passo na branch [topicos/t10/p1](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t10/p1). 
+
 Neste passo a passo a ideia é mostrar como é a configuração básica para a realização de testes unitários.
+
+O principio básico do teste unitário é testar cada cada isoladamente, e mockar suas dependências para garantir este isolamento.
 
 ## 1 - Correção de Serviços
 
