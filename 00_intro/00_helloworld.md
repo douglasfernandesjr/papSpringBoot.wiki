@@ -49,6 +49,7 @@ Vamos inicializar o projeto usando o [Spring Initializr](https://start.spring.io
 
 Após a criação do projeto ele deve ficar como na branch [t01/01](https://github.com/douglasfernandesjr/papSpringBoot/tree/t01/01)
 
-[H2](https://www.h2database.com/html/main.html) é um _in-memory database_, vamos utilizar para conseguir fazer os exemplos sem exigir a instalação de um banco de dados específico. 
+
+Ao executar o projeto, e acessar o endereço [http://localhost:8080/](http://localhost:8080/), deve exibir a mensagem: "Whitelabel Error Page", pois ainda não criamos nenhum controller.
 
 Siga para o próximo tópico: [Primeira Entidade](https://github.com/douglasfernandesjr/papSpringBoot/wiki/01_primeiraentidade)
