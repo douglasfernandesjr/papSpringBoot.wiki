@@ -47,7 +47,7 @@ Vamos inicializar o projeto usando o [Spring Initializr](https://start.spring.io
 - **Dependencies** : Web, Lombok
 
 
-Após a criação do projeto ele deve ficar como na branch [t01/01](https://github.com/douglasfernandesjr/papSpringBoot/tree/t01/01)
+Após a criação do projeto ele deve ficar como na branch [t01/01](https://github.com/douglasfernandesjr/papSpringBoot/tree/t01/01/project)
 
 
 Ao executar o projeto, e acessar o endereço [http://localhost:8080/](http://localhost:8080/), deve exibir a mensagem: "Whitelabel Error Page", pois ainda não criamos nenhum controller.
