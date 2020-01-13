@@ -14,13 +14,14 @@ Vamos inicializar o projeto usando o [Spring Initializr](https://start.spring.io
 
 - **Project**: Maven Project
 - **Language**: Java
-- **Spring Boot**: 2.1.4
-- **Project Metadata / Packaging**: War
+- **Spring Boot**: 2.1.11
+- **Project Metadata / Artifact**: project
+- **Project Metadata / Packaging**: Jar
 - **Project Metadata / Java Version**: 8
-- **Dependencies** : Web, JPA, H2, Thymeleaf
+- **Dependencies** : Web, Lombok
 
 
-Após a criação do projeto ele deve ficar como na branch [topicos/t1/p1](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t1/p1)
+Após a criação do projeto ele deve ficar como na branch [t01/01](https://github.com/douglasfernandesjr/papSpringBoot/tree/t01/01)
 
 [H2](https://www.h2database.com/html/main.html) é um _in-memory database_, vamos utilizar para conseguir fazer os exemplos sem exigir a instalação de um banco de dados específico. 
 
