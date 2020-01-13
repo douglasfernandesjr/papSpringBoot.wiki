@@ -60,4 +60,4 @@ Após a criação do projeto ele deve ficar como na branch [t01/01](https://gith
 
 Ao executar o projeto, e acessar o endereço [http://localhost:8080/](http://localhost:8080/), deve exibir a mensagem: "Whitelabel Error Page", pois ainda não criamos nenhum controller.
 
-Siga para o próximo tópico: [Primeira Entidade](https://github.com/douglasfernandesjr/papSpringBoot/wiki/01_primeiraentidade)
+Siga para o próximo tópico: [Primeiro EndPoint](https://github.com/douglasfernandesjr/papSpringBoot/wiki/01_endpoint)
