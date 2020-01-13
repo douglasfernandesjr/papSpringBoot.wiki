@@ -1,6 +1,6 @@
 # Configurando o Swagger!
 
-Começamos este passo na branch [topicos/t4/p1](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t4/p1), e vamos concluir na branch [topicos/t5/p1](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t5/p1).
+Começamos este passo na branch [t01/02](https://github.com/douglasfernandesjr/papSpringBoot/tree/t01/02/project)
 
 ## Passo a Passo:
 1. Vamos editar o arquivo pom.xml, para adicionar duas novas dependencias
@@ -17,10 +17,18 @@ Começamos este passo na branch [topicos/t4/p1](https://github.com/douglasfernan
 			<version>2.8.0</version>
 		</dependency>
 ```
-2. Dentro da package _com.example.demo.configuration_, criem uma nova classe _SwaggerConfig_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t5/p1/demo/src/main/java/com/example/demo/configuration/SwaggerConfig.java).
 
-3. Acessem [http://localhost:8080/swagger-ui.html](http://localhost:8080/swagger-ui.html)
+2  Criar a package: _com.example.project.configuration_.
+3. Dentro da package _com.example.project.configuration_, criem uma nova classe _SwaggerConfig_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/t01/03/project/src/main/java/com/example/project/configuration/SwaggerConfig.java).
 
-Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t4/p1...topicos/t5/p1)
+
+Acessem [http://localhost:8080/swagger-ui.html](http://localhost:8080/swagger-ui.html)
+
+Branch final: [t01/03](https://github.com/douglasfernandesjr/papSpringBoot/tree/t01/02/project)
+
+Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/t01/02.../t01/03)
+
+
+Siga para o próximo tópico: [Swagger](https://github.com/douglasfernandesjr/papSpringBoot/wiki/02_swagger)
 
 Siga para o próximo tópico: [Spring Security](https://github.com/douglasfernandesjr/papSpringBoot/wiki/05_introsecurity)
