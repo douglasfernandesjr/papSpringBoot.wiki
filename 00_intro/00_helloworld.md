@@ -26,6 +26,14 @@ Escolha algum IDE, e a instale, para desenvolver a sua aplicação, algumas opç
 - Intellij
 - VsCode
 
+Para o VSCode Algumas extensões necessárias:
+- Spring Boot Tools
+- Spring Initializr
+- Spring Boot Dashboard
+- Lombok Annotations Support for VS Code
+- [Mais Informações](https://code.visualstudio.com/docs/java/java-spring-boot)
+
+
 Para começar, vou listar alguns links importantes:
 
 - [Site Oficial do Spring](https://spring.io)
