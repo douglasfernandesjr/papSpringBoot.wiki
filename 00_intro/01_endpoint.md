@@ -1,8 +1,6 @@
-# Primeiro REST!
+# Primeiro End Point!
 
-Agora vamos criar nosso primeiro Controller, para criarmos um endpoint Restfull.
-
-
+Agora vamos criar nosso primeiro Controller.
 
 Começamos este passo na branch  [t01/01](https://github.com/douglasfernandesjr/papSpringBoot/tree/t01/01/project)
 
