@@ -39,5 +39,9 @@ Branch final [t02/03](https://github.com/douglasfernandesjr/papSpringBoot/tree/t
 
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/t02/02...t02/03)
 
+
+Pequeno Desafio: Criar um validador para um campo Date, aonde a data deve estar em um range de + ou - 7 dias da data atual.
+
+
 Siga para o próximo tópico: [Primeira Entidade](https://github.com/douglasfernandesjr/papSpringBoot/wiki/05_primeiraentidade)
 
