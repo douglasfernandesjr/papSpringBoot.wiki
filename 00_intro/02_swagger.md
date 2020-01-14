@@ -29,5 +29,5 @@ Branch final: [t01/03](https://github.com/douglasfernandesjr/papSpringBoot/tree/
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/t01/02.../t01/03)
 
 
-Siga para o próximo tópico: [Primeiro End Point](https://github.com/douglasfernandesjr/papSpringBoot/wiki/03_segundoendpoint)
+Siga para o próximo tópico: [Segundo End Point](https://github.com/douglasfernandesjr/papSpringBoot/wiki/03_segundoendpoint)
 
