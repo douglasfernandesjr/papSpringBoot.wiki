@@ -1,6 +1,6 @@
 # Query Customizada
 
-[H2](https://www.h2database.com/html/main.html) é um _in-memory database_, vamos utilizar para conseguir fazer os exemplos sem exigir a instalação de um banco de dados específico. 
+
 
 
 Exemplos de como criar uma query customizada dentro de um repositorio padrão.
