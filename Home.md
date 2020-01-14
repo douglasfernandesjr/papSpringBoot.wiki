@@ -10,7 +10,7 @@ A proposta deste repositório é criar um tutorial passo a passo para ensinar Sp
 2. [Primeiro End Point](https://github.com/douglasfernandesjr/papSpringBoot/wiki/01_endpoint)
 3. [Swagger](https://github.com/douglasfernandesjr/papSpringBoot/wiki/02_swagger)
 ## 02 - Web
-4. [Segundo End Point](https://github.com/douglasfernandesjr/papSpringBoot/wiki/03_primeiroendpoint)
+4. [Segundo End Point](https://github.com/douglasfernandesjr/papSpringBoot/wiki/03_segundoendpoint)
 5. [Validação em REST](https://github.com/douglasfernandesjr/papSpringBoot/wiki/04_restvalidation)
 ## 03 - Data
 
