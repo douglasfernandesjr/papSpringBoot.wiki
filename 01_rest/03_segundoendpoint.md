@@ -24,4 +24,4 @@ Começamos este passo na branch [t01/end](https://github.com/douglasfernandesjr/
 
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/t01/03...t02/01)
 
-Siga para o próximo tópico: [Swagger](https://github.com/douglasfernandesjr/papSpringBoot/wiki/04_restvalidation)
+Siga para o próximo tópico: [Validação Rest](https://github.com/douglasfernandesjr/papSpringBoot/wiki/04_restvalidation)
