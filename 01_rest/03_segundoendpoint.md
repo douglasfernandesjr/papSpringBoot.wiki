@@ -16,7 +16,7 @@ Começamos este passo na branch [t01/end](https://github.com/douglasfernandesjr/
 
 2. Criando o Serviço.
 - Criar a package: _com.example.project.service_.
-- Dentro da package _com.example.project.service__, criem uma nova classe _ClientService_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/t02/01/project/src/main/java/com/example/project/service/ClientService.java)
+- Dentro da package _com.example.project.service_, criem uma nova classe _ClientService_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/t02/01/project/src/main/java/com/example/project/service/ClientService.java)
 
 3. Criando o Controller.
 - Criar a package: _com.example.project.controller_.
