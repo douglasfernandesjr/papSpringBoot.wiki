@@ -14,8 +14,8 @@ A proposta deste repositório é criar um tutorial passo a passo para ensinar Sp
 4. [Primeiro Rest](https://github.com/douglasfernandesjr/papSpringBoot/wiki/03_primeirorest)
 5. [Validação em REST](https://github.com/douglasfernandesjr/papSpringBoot/wiki/04_restvalidation)
 ## Data
-6. [Primeira Entidade](https://github.com/douglasfernandesjr/papSpringBoot/wiki/09_customquery)
-7. [Custom Query](https://github.com/douglasfernandesjr/papSpringBoot/wiki/09_customquery)
+6. [Primeira Entidade](https://github.com/douglasfernandesjr/papSpringBoot/wiki/05_primeiraentidade)
+7. [Custom Query](https://github.com/douglasfernandesjr/papSpringBoot/wiki/06_customquery)
 ## Teste Unitários
 
 ## Spring Security
