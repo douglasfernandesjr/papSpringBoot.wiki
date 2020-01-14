@@ -4,29 +4,40 @@ A proposta é adicionar validações para os objetos da nossa API Rest Simples.
 
 Referência: [Spring REST Validation Example](https://www.mkyong.com/spring-boot/spring-rest-validation-example/)
 
-Começamos este passo na branch [topicos/t8/p1](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t8/p1).
+Agora vamos criar uma serviço REST para manipular o nosso cadastro.
+
+Começamos este passo na branch [t02/01](https://github.com/douglasfernandesjr/papSpringBoot/tree/t02/01/project)
 
 Inicialmente foi feita uma limpeza no código para tira arquivos necessários, e referências que não estavam sendo usada, para fazer as mesma alteraçoes veja a [DIFF com a branch anterior](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t7/p3...topicos/t8/p1)
 
 ## Passo a Passo 1
-Para adicionar a validação simples, será necessário adicionar a _annotation_ _@Valid_ no parametro de entrada. Depois destas alterações, chamadas inválidas irão retornar um objeto padrão de erro especificando as pendências.
 
-1. Altere o controller _ApiClientController_, para adicionar _@Valid_. [DIFF alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t8/p1...topicos/t8/p2#diff-ccc2febc9b7f61dc3245e949678d33cb) [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t8/p2/demo/src/main/java/com/example/demo/controller/ApiClientController.java).
+Podemos utilizar as validações da package `javax.validation.constraints` nos nossos modelos de entradas, e para adicionar a validação simples no controller, somente será necessário adicionar a _annotation_ _@Valid_ no parametro de entrada. 
 
-Branch final [topicos/t8/p2](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t7/p1).
-Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t8/p1...topicos/t8/p2)
+Depois destas alterações, chamadas inválidas irão retornar um objeto padrão de erro especificando as pendências.
+
+1. Altere a classe _ClientCreateRequest_, para adicionar as validações. [DIFF alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/t02/01...t02/02#diff-3717ec34495594a4ff00a297ef9a135b). [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/blob/t02/02/project/src/main/java/com/example/project/domain/dto/request/ClientCreateRequest.java).
+2. Altere o controller _ClientController_, para adicionar _@Valid_. [DIFF alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/t02/01...t02/02#diff-13028c985c54679bdf61100e1c06350f) [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/t02/02/project/src/main/java/com/example/project/controller/ClientController.java).
+
+Branch final [t02/02](https://github.com/douglasfernandesjr/papSpringBoot/tree/t02/02/project).
+
+Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/t02/01...t02/02)
+
+Acessem [http://localhost:8080/swagger-ui.html](http://localhost:8080/swagger-ui.html), e tentem fazer uma requisição inválida.
 
 ## Passo a Passo 2
 Agora vamos fazer um validador customizado, para validar o campo phone do cadastro.
 
-1. Criar a package: _com.example.demo.model.validators_.
-2. Dentro da package _com.example.demo.model.validators_, crie uma nova @interface _Phone_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t8/p3/demo/src/main/java/com/example/demo/model/validators/Phone.java).
-3. Dentro da package _com.example.demo.model.validators_, crie uma nova classe _PhoneValidator_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t8/p3/demo/src/main/java/com/example/demo/model/validators/PhoneValidator.java).
-4. Atualize o modelo _ClientCreateRequest_, para adicionar a nova validação. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t8/p3/demo/src/main/java/com/example/demo/model/request/ClientCreateRequest.java).
+1. Criar a package: _com.example.demo.domain.validators_.
+2. Dentro da package _com.example.demo.domain.validators_, crie uma nova @interface _Phone_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t02/02...t02/03#diff-2055c3b0cce4b73b31c364f949421a5b).
+3. Dentro da package _com.example.demo.model.validators_, crie uma nova classe _PhoneValidator_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t02/02...t02/03#diff-6b4a090c5d6b0564571a1abc4ec224d3).
+4. Atualize o modelo _ClientCreateRequest_, para adicionar a nova validação. [DIFF](https://github.com/douglasfernandesjr/papSpringBoot/compare/t02/02...t02/03#diff-3717ec34495594a4ff00a297ef9a135b).
 
-Branch final [topicos/t8/p3](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t8/p3).
-Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t8/p2...topicos/t8/p3)
+Acessem [http://localhost:8080/swagger-ui.html](http://localhost:8080/swagger-ui.html), e tentem fazer uma requisição inválida.
 
+Branch final [t02/03](https://github.com/douglasfernandesjr/papSpringBoot/tree/t02/03/project).
 
-Siga para o próximo tópico: [Spring Security](https://github.com/douglasfernandesjr/papSpringBoot/wiki/08_resttests)
+Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/t02/02...t02/03)
+
+Siga para o próximo tópico: [Primeira Entidade](https://github.com/douglasfernandesjr/papSpringBoot/wiki/05_primeiraentidade)
 
