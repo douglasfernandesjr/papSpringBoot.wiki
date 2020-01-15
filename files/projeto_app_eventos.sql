@@ -14,15 +14,15 @@ go
 
 
 create table Evento (
-   IdEvento             int						identity,
-   IdEventoStatus		int						not null,
-   IdCategoriaEvento	int						not null,		
-   Nome					varchar(250)			not null,
+   IdEvento             int					identity,
+   IdEventoStatus		   int					not null,
+   IdCategoriaEvento	   int					not null,		
+   Nome					   varchar(250)		not null,
    DataHoraInicio       datetime				not null,
    DataHoraFim          datetime				not null,
-   Local				varchar(250)			not null,
-   Descricao            varchar(1000)			not null,
-   LimiteVagas			int						not null,
+   Local				      varchar(250)		not null,
+   Descricao            varchar(1000)		not null,
+   LimiteVagas			   int					not null,
    constraint PK_Evento primary key (IdEvento)
 )
 go
@@ -54,9 +54,9 @@ go
 
 
 SET IDENTITY_INSERT StatusEvento ON
-INSERT INTO StatusEvento ([IdEventoStatus],[NomeStatus]) VALUES (1,'Aberto para inscrições');
+INSERT INTO StatusEvento ([IdEventoStatus],[NomeStatus]) VALUES (1,'Aberto para inscriÃ§Ãµes');
 INSERT INTO StatusEvento ([IdEventoStatus],[NomeStatus]) VALUES (2,'Em andamento');
-INSERT INTO StatusEvento ([IdEventoStatus],[NomeStatus]) VALUES (3,'Concluído');
+INSERT INTO StatusEvento ([IdEventoStatus],[NomeStatus]) VALUES (3,'ConcluÃ­do');
 INSERT INTO StatusEvento ([IdEventoStatus],[NomeStatus]) VALUES (4,'Cancelado');
 SET IDENTITY_INSERT StatusEvento OFF
 
