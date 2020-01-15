@@ -25,7 +25,7 @@ Referências:
 
 2. Criar a package: _com.example.project.domain.entities_.
 3. Dentro da package _com.example.project.domain.entities_, crie uma nova classe _Client_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t02/end...t03/01#diff-a4e2cadf2de37145ff05b922d1df0725).
-4. Criar uma nova package: _com.example.demo.repository_.
+4. Criar uma nova package: _com.example.project.repository_.
 5. Dentro da package criada, criem uma nova interface _ClientRepository_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t02/end...t03/01#diff-0f3e4945d027c8f78e8940e0f12c6667).
 -  Criamos uma interface especifica, que extende as funcionalidades padrões do JPA para a nossa entidade padrão.
 6.  Vamos altear a classe _ClientService_, para usar nosso repositório de dados. [DIFF](https://github.com/douglasfernandesjr/papSpringBoot/compare/t02/end...t03/01#diff-340b4bffdb4ca705d48b3b95a4a62b06).
