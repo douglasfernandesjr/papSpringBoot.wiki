@@ -30,10 +30,10 @@ Criação de mapeamento de entidade.
 2. E colocar a configuração no arquivo _application.properties_, que fica na pasta _/project/src/main/resources_ [DIFF](https://github.com/douglasfernandesjr/papSpringBoot/compare/t03/03...t03/04#diff-b8f4e17f47d1bd04ea9273c21eae5614)
 
 
-## Exercio de DBFirst
+## Exercício de DBFirst
 
 Criar um banco de dados usando o script: [Arquivo de criação de Banco](https://raw.githubusercontent.com/wiki/douglasfernandesjr/papSpringBoot/files/projeto_app_eventos.sql).
 
 1. Fazer a Modelagem de Dados
-2. Criar as Apis Necessárias.
+
 
