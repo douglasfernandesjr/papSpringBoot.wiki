@@ -22,6 +22,6 @@ Começamos este passo na branch [t01/end](https://github.com/douglasfernandesjr/
 - Criar a package: _com.example.project.controller_.
 - Dentro da package _com.example.project.controller_, criem uma nova classe _ClientController_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/t02/01/project/src/main/java/com/example/project/controller/ClientController.java)
 
-Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/t01/03...t02/01)
+Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/t01/end...t02/01)
 
 Siga para o próximo tópico: [Validação Rest](https://github.com/douglasfernandesjr/papSpringBoot/wiki/04_restvalidation)
