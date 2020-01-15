@@ -9,9 +9,9 @@ Exemplo de como criar uma query customizada dentro de um repositorio padrão.
 - Atualizar o _ClientService_ [Diff](https://github.com/douglasfernandesjr/papSpringBoot/compare/t03/02...t03/03#diff-340b4bffdb4ca705d48b3b95a4a62b06).
 - Atualizar o _ClientController_ [Diff](https://github.com/douglasfernandesjr/papSpringBoot/compare/t03/02...t03/03#diff-13028c985c54679bdf61100e1c06350f).
 
-Branch final [t02/03](https://github.com/douglasfernandesjr/papSpringBoot/tree/t03/03/project).
+Branch final [t03/03](https://github.com/douglasfernandesjr/papSpringBoot/tree/t03/03/project).
 
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/t03/02...t03/03)
 
 
-Siga para o próximo tópico: [Database First](https://github.com/douglasfernandesjr/papSpringBoot/wiki/07_databasefirst)
+Siga para o próximo tópico: [Database](https://github.com/douglasfernandesjr/papSpringBoot/wiki/07_database)
