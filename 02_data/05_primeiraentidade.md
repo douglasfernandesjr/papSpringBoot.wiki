@@ -30,6 +30,8 @@ Referências:
 -  Criamos uma interface especifica, que extende as funcionalidades padrões do JPA para a nossa entidade padrão.
 5.  Vamos altear a classe _ClientService_, para usar nosso repositório de dados. [DIFF](https://github.com/douglasfernandesjr/papSpringBoot/compare/t02/end...t03/01#diff-340b4bffdb4ca705d48b3b95a4a62b06).
 
+Branch final [t02/03](https://github.com/douglasfernandesjr/papSpringBoot/tree/t03/01/project).
+
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/t02/end...t03/01)
 
 
@@ -57,8 +59,10 @@ Mapeamento manual, não é algo fácil de ser fazer, nem legal. Para isso demos 
 - Atualizar o _ClientService_ [Diff](https://github.com/douglasfernandesjr/papSpringBoot/compare/t03/01...t03/02#diff-340b4bffdb4ca705d48b3b95a4a62b06).
 - Atualizar o _ClientController_ [Diff](https://github.com/douglasfernandesjr/papSpringBoot/compare/t03/01...t03/02#diff-13028c985c54679bdf61100e1c06350f).
 
+Branch final [t02/03](https://github.com/douglasfernandesjr/papSpringBoot/tree/t03/02/project).
+
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/t03/01...t03/02)
 
 Pequeno Desafio: concluir o nosso end-point REST, adicionar os metodos PUT e DELETE.
 
-Siga para o próximo tópico: [Primeira Página](https://github.com/douglasfernandesjr/papSpringBoot/wiki/05_primeiraentidade)
+Siga para o próximo tópico: [06_databasefirst](https://github.com/douglasfernandesjr/papSpringBoot/wiki/06_databasefirst)
