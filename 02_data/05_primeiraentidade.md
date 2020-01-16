@@ -65,4 +65,4 @@ Para ver as alterações completas [DIFF das alterações](https://github.com/do
 
 Pequeno Desafio: concluir o nosso end-point REST, adicionar os metodos PUT e DELETE.
 
-Siga para o próximo tópico: [06_databasefirst](https://github.com/douglasfernandesjr/papSpringBoot/wiki/06_databasefirst)
+Siga para o próximo tópico: [Custom Query](https://github.com/douglasfernandesjr/papSpringBoot/wiki/06_customquery)
