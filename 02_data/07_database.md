@@ -22,18 +22,22 @@ Criação de mapeamento de entidade.
 
 ## Passo a Passo 1 - Relacionando Entidades
 1. Vamos criar um exemplo simples de relacionamento com FK.
-2. Dentro da package _com.example.project.domain.entities_, crie uma nova classe _ClientOrder_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t03/03...t03/04#diff-211cd900c5e79c0e77cf122a2515447b).
+2. Dentro da package _com.example.project.domain.entities_, crie uma nova classe _ClientOrder_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t03/04...t03/05#diff-211cd900c5e79c0e77cf122a2515447b).
 
 
 ## Passo a Passo 2 - no SQL Server.
-1. Vamos adicionar a dependência no _pom.xml_. [DIFF](https://github.com/douglasfernandesjr/papSpringBoot/compare/t03/03...t03/04#diff-710b903df855443d92661e8268824f3e)
-2. E colocar a configuração no arquivo _application.properties_, que fica na pasta _/project/src/main/resources_ [DIFF](https://github.com/douglasfernandesjr/papSpringBoot/compare/t03/03...t03/04#diff-b8f4e17f47d1bd04ea9273c21eae5614)
+Para este passo será necessário ter um base SQL Server disponível, pode ser a instalação local do SQL Serve Express. Para mais informações de configuração [veja este link](https://dzone.com/articles/configuring-spring-boot-for-microsoft-sql-server)
 
+1. Vamos adicionar a dependência no _pom.xml_. [DIFF](https://github.com/douglasfernandesjr/papSpringBoot/compare/t03/04...t03/05#diff-710b903df855443d92661e8268824f3e)
+2. E colocar a configuração no arquivo _application.properties_, que fica na pasta _/project/src/main/resources_ [DIFF](https://github.com/douglasfernandesjr/papSpringBoot/compare/t03/04...t03/05#diff-b8f4e17f47d1bd04ea9273c21eae5614)
+
+Ao executar o projeto as tabelas serão criadas no banco de dados.
+ 
 
 ## Exercício de DBFirst
 
-Criar um banco de dados usando o script: [Arquivo de criação de Banco](https://raw.githubusercontent.com/wiki/douglasfernandesjr/papSpringBoot/files/projeto_app_eventos.sql).
-
-1. Fazer a Modelagem de Dados
+1. Criar um banco de dados usando o script: [Arquivo de criação de Banco](https://raw.githubusercontent.com/wiki/douglasfernandesjr/papSpringBoot/files/projeto_app_eventos.sql).
+2. Crie um novo projeto. 
+3. Faça a modelagem dos dados, e crie os end-points necessários.
 
 
