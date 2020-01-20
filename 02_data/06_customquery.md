@@ -2,8 +2,11 @@
 
 Exemplo de como criar uma query customizada dentro de um repositorio padrão.
 
+Links Adicionais:
+- [JPA named parameters](https://www.objectdb.com/java/jpa/query/parameter)
+
 ## Passo a Passo: 
-1. Vamo alterar nosso repositório para criar uma query customizada.
+1. Vamos alterar nosso repositório para criar uma query customizada.
 - Altere o _ClientRepository._ [DIFF](https://github.com/douglasfernandesjr/papSpringBoot/compare/t03/02...t03/03#diff-0f3e4945d027c8f78e8940e0f12c6667).
 2. Agora vamos alterar nosso codigo para usar as novas funcionalidades.
 - Atualizar o _ClientService_ [Diff](https://github.com/douglasfernandesjr/papSpringBoot/compare/t03/02...t03/03#diff-340b4bffdb4ca705d48b3b95a4a62b06).
