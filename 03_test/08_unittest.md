@@ -45,7 +45,7 @@ Para ver as alterações completas [DIFF das alterações](https://github.com/do
 ## Extra Configurando o Jacoco
 Através do Jacoco, conseguimos ver a cobertura de testes do nosso código.
 
-1. Edite o arquivo build.gradle. Diff. Arquivo final.
+1. Edite o arquivo build.gradle. Diff. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/02...t04/03#diff-710b903df855443d92661e8268824f3e).
 2. No terminal, execute o comando _mvn test_
 - Este comando vai gerar a pasta /target/site/jacoco. Agora temos a cobertura dos nossos testes no formato HTMl.
 
