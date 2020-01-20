@@ -3,8 +3,9 @@
 Exemplo de como criar pesquisar customizadas dentro de um repositorio padrão.
 
 Links Adicionais:
-- [Query Parameters in JPA](https://www.objectdb.com/java/jpa/query/parameter)
 - [Query Methods](https://docs.spring.io/spring-data/jpa/docs/current/reference/html/#jpa.query-methods)
+- [Query Parameters in JPA](https://www.objectdb.com/java/jpa/query/parameter)
+
 
 ## Passo a Passo - Com SQL: 
 1. Vamos alterar nosso repositório para criar uma query customizada.
