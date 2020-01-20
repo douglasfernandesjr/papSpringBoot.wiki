@@ -27,10 +27,26 @@ Para ver as alterações completas [DIFF das alterações](https://github.com/do
 
 ## Unit Test - Services
 
+1. Na package _com.example.project.service_ crie a classe _ClientServiceTest_ [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/01...t04/02#diff-d110f71ee0fc5be16557d339045298eb).
 
+
+Desafio: Completar os testes unitários da _ClientServiceTest_.
+
+## Unit Test - Controller
+
+1. Na package _com.example.project.controller_ crie a classe _ClientControllerTest_ [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/01...t04/02#diff-a49872a257aa5587fd25e994966df6c9).
+1. Na package _com.example.project.domain.dto.request_ crie a classe _ClientCreateRequestTest_ [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/01...t04/02#diff-6ffe3d7e162d9ba061a4284bfe80f58e).
 
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/01...t04/02)
 
-## Unit Test - Controller
+
+## Extra Configurando o Jacoco
+Através do Jacoco, conseguimos ver a cobertura de testes do nosso código.
+
+1. Edite o arquivo build.gradle. Diff. Arquivo final.
+2. No terminal, execute o comando _mvn test_
+- Este comando vai gerar a pasta /target/site/jacoco. Agora temos a cobertura dos nossos testes no formato HTMl.
+
+Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/02...t04/03)
 
 
