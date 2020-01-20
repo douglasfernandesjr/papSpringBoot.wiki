@@ -10,6 +10,7 @@
 6. [Primeira Entidade](https://github.com/douglasfernandesjr/papSpringBoot/wiki/05_primeiraentidade)
 7. [Custom Query](https://github.com/douglasfernandesjr/papSpringBoot/wiki/06_customquery)
 8. [Database](https://github.com/douglasfernandesjr/papSpringBoot/wiki/07_database)
-## Teste Unitários
+## 04 - Teste Automatizados
+9. [Unit Test](https://github.com/douglasfernandesjr/papSpringBoot/wiki/08_unittest)
 
 ## Spring Security
