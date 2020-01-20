@@ -20,7 +20,9 @@ Agora todas as alterações serão feitas na pasta _project/src/test/java_. Toda
 3. Na package _com.example.project.configuration_ crie a classe _MapperConfigTest_ [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t03/end...t04/01#diff-cf201eddef4e9a5f0c040ece8b31c417).
 4. Na package _com.example.project.configuration_ crie a classe _SwaggerConfigTest_ [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t03/end...t04/01#diff-578df5841d0eee033679192a81e782af).
 5. Na package _com.example.project.domain.mapper_ crie a classe _ClientMapperTest_ [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t03/end...t04/01#diff-ebea21dcad4e5dd5554bc14ffb6d2000).
-6. Na package _com.example.project.domain.validators_ crie a classe _PhoneValidatorTest _ [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t03/end...t04/01#diff-dd95b00a55c27a0d5e0a7eff0ad64337).
+6. Na package _com.example.project.domain.validators_ crie a classe _PhoneValidatorTest_ [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t03/end...t04/01#diff-dd95b00a55c27a0d5e0a7eff0ad64337).
+
+Desafio: Criar o teste unitário para o validador de data.
 
 
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/t03/end...t04/01)
