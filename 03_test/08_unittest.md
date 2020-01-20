@@ -1,40 +1,36 @@
 # Unit Test
 
-Começamos este passo na branch [topicos/t10/p1](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t10/p1). 
+Agora a ideia é gerar unit tests simples.
 
-Neste passo a passo a ideia é mostrar como é a configuração básica para a realização de testes unitários.
+Começamos este passo na branch [t03/end](https://github.com/douglasfernandesjr/papSpringBoot/tree/t03/end/project)
 
-O principio básico do teste unitário é testar cada cada isoladamente, e mockar suas dependências para garantir este isolamento.
+Todos os testes são feitos project/src/test/java/. Aonde teremos que criar novamente todas as packages.
 
-## 1 - Correção de Serviços
+A proposta é testar de formar isolada cada classe que criamos, sem considerar suas dependências.
 
-Será necessário ajustar a configuração dos nossos serviços, para que a injeção não seja feito no construtor, devido a estrutura de testes unitários.
+## Unit Test - Qualquer Classe
 
-1. Altere o arquivo _ClientService.java_, para corrigir o retorno da API. [DIFF final](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t10/p1...topicos/t11/p1#diff-2480a62f758de246871148a15a24cacf) [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t11/p1/demo/src/main/java/com/example/demo/service/ClientService.java).
-2. Altere o arquivo _UserService.java_, para corrigir o retorno da API. [DIFF final](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t10/p1...topicos/t11/p1#diff-8435f947db35649a4d8623886d5f198f) [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t11/p1/demo/src/main/java/com/example/demo/service/UserService.java).
+1. Vamos ajustar as nossos modelos, para facilitar os testes.
+- Altere a classe _ClientResponse.java_. [DIFF](https://github.com/douglasfernandesjr/papSpringBoot/compare/t03/end...t04/01#diff-e025e1a156453d90e69f136c8f794070).
+- Altere a classe _Client.java_. [DIFF](https://github.com/douglasfernandesjr/papSpringBoot/compare/t03/end...t04/01#diff-a4e2cadf2de37145ff05b922d1df0725).
 
-Branch final [topicos/t11/p1](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t11/p1).
-Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t10/p1...topicos/t11/p1)
+Agora todas as alterações serão feitas na pasta _project/src/test/java_. Todas as packages devem ser criadas novamente.
 
-## 2 - Unit Test Repositório
+2. Altere a classe DemoApplicationTests [DIFF](https://github.com/douglasfernandesjr/papSpringBoot/compare/t03/end...t04/01#diff-bf2a7df7a94a239c90672cff82b8eef1).
+3. Na package _com.example.project.configuration_ crie a classe _MapperConfigTest_ [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t03/end...t04/01#diff-cf201eddef4e9a5f0c040ece8b31c417).
+4. Na package _com.example.project.configuration_ crie a classe _SwaggerConfigTest_ [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t03/end...t04/01#diff-578df5841d0eee033679192a81e782af).
+5. Na package _com.example.project.domain.mapper_ crie a classe _ClientMapperTest_ [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t03/end...t04/01#diff-ebea21dcad4e5dd5554bc14ffb6d2000).
+6. Na package _com.example.project.domain.validators_ crie a classe _PhoneValidatorTest _ [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t03/end...t04/01#diff-dd95b00a55c27a0d5e0a7eff0ad64337).
 
-Agora vamos criar um teste unitário para validar um método customizado no repositório.
 
-1. Todas as alterações serão dentro da para _test_.
-2. Criar a package: _com.example.demo.unit.repository_.
-3. Dentro da package, Crie o arquivo  _ClientRepositoryUnitTest.java_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t11/p2/demo/src/test/java/com/example/demo/unit/repository/ClientRepositoryUnitTest.java)
+Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/t03/end...t04/01)
 
-Branch final [topicos/t11/p2](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t11/p2).
-Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t11/p1...topicos/t11/p2)
+## Unit Test - Services
 
-## 3 - Unit Test Serviços
 
-Agora vamos criar um teste unitário para validar uma classe de serviço
 
-1. Todas as alterações serão dentro da para _test_.
-2. Criar a package: _com.example.demo.unit.service_.
-3. Dentro da package, crie o Arquivo  _UserServiceUnitTest.java_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t11/p3/demo/src/test/java/com/example/demo/unit/service/UserServiceUnitTest.java)
+Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/01...t04/02)
 
-Branch final [topicos/t11/p3](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t11/p3).
-Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t11/p2...topicos/t11/p3)
+## Unit Test - Controller
+
 
