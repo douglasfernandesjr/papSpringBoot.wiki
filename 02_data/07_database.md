@@ -30,8 +30,11 @@ Para este passo será necessário ter um base SQL Server disponível, pode ser a
 
 Ao executar o projeto as tabelas serão criadas no banco de dados.
 
-
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/t03/04...t03/05)
+
+### Exercicio
+Criar o controller RESTful para o modelo ClientOrder, criar as 4 operações.
+
  
 ## Exercício de DBFirst
 

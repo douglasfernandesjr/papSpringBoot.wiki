@@ -52,3 +52,4 @@ Através do Jacoco, conseguimos ver a cobertura de testes do nosso código.
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/02...t04/03)
 
 
+Siga para o próximo tópico: [Integration Test](https://github.com/douglasfernandesjr/papSpringBoot/wiki/09_integrationtest)
