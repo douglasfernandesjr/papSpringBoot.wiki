@@ -9,9 +9,10 @@ Através dos testes integrados, iremos subir nossa aplicação e realizar chamad
 Vamos configurar o H2 somente para as classes de teste.
 
 1. Edite o _pom.xml_. [DIFF](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/03...t04/04#diff-710b903df855443d92661e8268824f3e)
-2. Dentro da pasta _/project/src/test_, crie uma pasta _resources_. Dentro desta pasta crie o arquivo _application-integrationtests.properties_. [Arquivo](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/03...t04/04#diff-ddb525da6cc7b8a723aedbb564cfbd6c)
+2. Dentro da pasta _/project/src/test_, crie uma pasta _resources_. Dentro desta pasta crie o arquivo _application-integrationtests.properties_. [Arquivo](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/03...t04/04#diff-ddb525da6cc7b8a723aedbb564cfbd6c).
 
 partir deste ponto, todas as alterações serão dentro da para _test_.
+
 3. Crie a package: _utils_, dentro o arquivo _IntegrationTestConfig.java_. [Arquivo](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/03...t04/04#diff-d0e4f0da601401cae80c2fddf6c59b65)
 4. Dentro da package: _com.example.project.controller_, crie o arquivo  _HelloWorldControllerIntTest.java_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/03...t04/04#diff-eecba108a2febcf5e15666477faeb017)
 5. Dentro da package: _com.example.project.controller_, crie o arquivo  _ClientControllerTestIntTest .java_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/03...t04/04#diff-d3d1582f7f6fc761967eebbd67f8d23d)
