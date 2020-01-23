@@ -4,7 +4,9 @@ Começamos este passo na branch [t04/03](https://github.com/douglasfernandesjr/p
 
 Através dos testes integrados, iremos subir nossa aplicação e realizar chamadas para os end-points, para validar todas as camadas em conjunto.
 
-## Configuração.
+## Teste integrados com o MockMVC
+
+### Configuração.
 
 Vamos configurar o H2 somente para as classes de teste.
 
