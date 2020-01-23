@@ -18,5 +18,6 @@ A proposta deste repositório é criar um tutorial passo a passo para ensinar Sp
 8. [Database](https://github.com/douglasfernandesjr/papSpringBoot/wiki/07_database)
 ## 04 - Teste Automatizados
 9. [Unit Test](https://github.com/douglasfernandesjr/papSpringBoot/wiki/08_unittest)
+10. [Integration Test](https://github.com/douglasfernandesjr/papSpringBoot/wiki/09_integrationtest)
 
 ## Spring Security
