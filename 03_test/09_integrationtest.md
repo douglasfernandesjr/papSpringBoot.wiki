@@ -20,3 +20,9 @@ partir deste ponto, todas as alterações serão dentro da para _test_.
 Branch final [t04/03](https://github.com/douglasfernandesjr/papSpringBoot/tree/t04/03).
 
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/03...t04/04)
+
+## Teste no Respository com @DataJpaTest
+
+1. Dentro da package: _com.example.project.repository_, crie o arquivo  _ClientRepositoryTest.java_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/04...t04/05#diff-43ad410eb5c1dc3683b70f22b3035fa1)
+
+Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/04...t04/05)
