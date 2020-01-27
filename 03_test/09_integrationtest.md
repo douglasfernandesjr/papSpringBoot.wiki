@@ -28,3 +28,6 @@ Para ver as alterações completas [DIFF das alterações](https://github.com/do
 1. Dentro da package: _com.example.project.repository_, crie o arquivo  _ClientRepositoryTest.java_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/04...t04/05#diff-43ad410eb5c1dc3683b70f22b3035fa1)
 
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/04...t04/05)
+
+
+Siga para o próximo tópico: [Spring Security](https://github.com/douglasfernandesjr/papSpringBoot/wiki/09_integrationtest)

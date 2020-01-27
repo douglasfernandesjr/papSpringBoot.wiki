@@ -19,5 +19,5 @@ A proposta deste repositório é criar um tutorial passo a passo para ensinar Sp
 ## 04 - Teste Automatizados
 9. [Unit Test](https://github.com/douglasfernandesjr/papSpringBoot/wiki/08_unittest)
 10. [Integration Test](https://github.com/douglasfernandesjr/papSpringBoot/wiki/09_integrationtest)
-
-## Spring Security
+## 05 Spring Security
+11. [Unit Test](https://github.com/douglasfernandesjr/papSpringBoot/wiki/10_security)
