@@ -20,7 +20,7 @@ Começamos este passo na branch [topicos/t5/p1](https://github.com/douglasfernan
     <dependency>
         <groupId>io.jsonwebtoken</groupId>
         <artifactId>jjwt</artifactId>
-        <version>0.7.0</version>
+        <version>0.9.1</version>
     </dependency>
 ```
 
@@ -28,7 +28,11 @@ Para ver as alterações completas [DIFF das alterações](https://github.com/do
 
 Siga para o próximo tópico: [Segurança em um API REST](https://github.com/douglasfernandesjr/papSpringBoot/wiki/06_restsecurity)
 
+Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/end...t05/01)
+
+Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/t05/01...t05/02)
 
 
+Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/t05/02...t05/03)
 
 
