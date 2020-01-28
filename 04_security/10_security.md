@@ -16,7 +16,7 @@ Vamos aqui exibir uma passo a passo para a construção do cadastro de usuários
     - crie a classe _SiteUser.java_. [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/end...t05/01#diff-f3825f1946eaf6cceba045305c909ce8)    
     - crie a classe _SiteUserRole.java_. [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/end...t05/01#diff-3936c82bf0d324d37650a06d0e7428f1)
 
-3. Na package _com.example.project.exception_, crie a classe _BussinessRuleException.java_. [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/end...t05/01#diff-d7aa2ba12c37ee11dfb4ae79c73dede81)
+3. Na package _com.example.project.exception_, crie a classe _BussinessRuleException.java_. [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/end...t05/01#diff-d7aa2ba12c37ee11dfb4ae79c73dede8)
 
 4. Na package _com.example.project.utils_, crie a classe _SiteRoles.java_. [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/end...t05/01#diff-03fead2d321b08f7138feafb0420d8b5)
 
@@ -26,6 +26,8 @@ Vamos aqui exibir uma passo a passo para a construção do cadastro de usuários
     - crie a classe _SSiteUserRoleRepository.java_. [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/end...t05/01#diff-514a954fc5ba52e64e9724d743e3a14b)
 
 6. Na package _com.example.project.service_, crie a classe _SiteUserService.java_. [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/end...t05/01#diff-ac9332ad34224eeba4d3794d1eac7a03)
+
+7. Na package _com.example.project.controller_, crie a classe _SiteUserController.java_. [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/end...t05/01#diff-286d46eaccc32cd50b43fa636433e7393)
 
 ### Teste
 
