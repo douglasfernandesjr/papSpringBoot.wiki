@@ -27,7 +27,7 @@ Vamos aqui exibir uma passo a passo para a construção do cadastro de usuários
 
 6. Na package _com.example.project.service_, crie a classe _SiteUserService.java_. [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/end...t05/01#diff-ac9332ad34224eeba4d3794d1eac7a03)
 
-7. Na package _com.example.project.controller_, crie a classe _SiteUserController.java_. [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/end...t05/01#diff-286d46eaccc32cd50b43fa636433e7393)
+7. Na package _com.example.project.controller_, crie a classe _SiteUserController.java_. [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/end...t05/01#diff-286d46eaccc32cd50b43fa636433e739 )
 
 ### Teste
 
