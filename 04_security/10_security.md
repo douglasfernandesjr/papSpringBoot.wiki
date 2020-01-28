@@ -39,3 +39,42 @@ Vamos aqui exibir uma passo a passo para a construção do cadastro de usuários
 
 
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/end...t05/01)
+
+## 2 - Criação de um teste para como nossa API de autenticação deve ficar.
+
+1. Na package _com.example.project.security_, crie a classe _BaseSecurityTest.java_. [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t05/01...t05/02#diff-4341e5d044962065b24a0ba50da7675b)
+
+Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/t05/01...t05/02)
+
+## 3 - Configuração do Sprint Security.
+
+1. Edite o _pom.xml_, para adicionar as dependências.[Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t05/02...t05/03#diff-710b903df855443d92661e8268824f3e)
+2. Na package _com.example.project.domain.entities_, edite a classe _SiteRole.java_. [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t05/02...t05/03#diff-bd3692d3a84c4030cd39c6973648c225)
+3. Na package _com.example.project.service_, edite a classe _SiteUserService.java_. [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t05/02...t05/03#diff-ac9332ad34224eeba4d3794d1eac7a03)
+4. Na package _com.example.project.configuration.security_
+- Crie o arquivo _WebSecurityConfig.java_. [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t05/02...t05/03#diff-7e52869a8eac2683a7e551ab422f4a37)
+- Crie a package _filters_:
+    - Crie o arquivo _JWTAuthenticationFilter.java_. [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t05/02...t05/03#diff-585b346cd7bec275869cba17e8eb1cad)
+    - Crie o arquivo _JWTLoginFilter.java_. [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t05/02...t05/03#diff-e107db3beb64165abd61d5cf8cdb85c2)
+- Crie a package _service_
+    - Crie o arquivo _TokenAuthenticationService.java_. [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t05/02...t05/03#diff-7959648ba040c99b15271e27c831f688)
+    - Crie o arquivo _AuthProviderService.java_. [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t05/02...t05/03#diff-1a2cc2558f4112c30a4624d6e5333898)
+
+5. Na pasta de testes:
+- Edite a classe _BaseSecurityTest.java_. [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t05/02...t05/03#diff-4341e5d044962065b24a0ba50da7675b)
+- Edite a classe _SiteUserServiceTest.java_. [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t05/02...t05/03#diff-7c8f652336b56971bcdb6dae6fba6a85)
+
+Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/t05/02...t05/03)
+
+## 4 - Adicionando Roles, e ajustanto testes.
+
+1. No Projeto
+- Edite a classe _ClientController.java_. [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t05/03...t05/04#diff-13028c985c54679bdf61100e1c06350f)
+- Edite a classe _HelloWorldController.java_. [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t05/03...t05/04#diff-17b9be87dfe133cb503e0ebca589a523)
+
+2. Nos Testes
+- Edite a classe _ClientControllerTestIntTest.java_. [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t05/03...t05/04#diff-d3d1582f7f6fc761967eebbd67f8d23d)
+- Edite a classe _HelloWorldControllerIntTest.java_. [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t05/03...t05/04#diff-eecba108a2febcf5e15666477faeb017)
+- Crie a package _com.example.project.security_, e dentro a classe _WithSecurity.java_. [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t05/03...t05/04#diff-16e7e9acb62541fb83405ffcd897d7e1)
+
+Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/t05/03...t05/04)
