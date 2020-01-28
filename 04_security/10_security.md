@@ -23,7 +23,7 @@ Vamos aqui exibir uma passo a passo para a construção do cadastro de usuários
 5. Na package _com.example.project.repository_ 
     - crie a classe _SiteRoleRepository.java_. [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/end...t05/01#diff-cc7b670a0612da165e4ebcc2c7fbdfd2)
     - crie a classe _SiteUserRepository.java_. [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/end...t05/01#diff-3aeb703f80e46d875eaa41773365bc00)    
-    - crie a classe _SSiteUserRoleRepository.java_. [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/end...t05/01#diff-514a954fc5ba52e64e9724d743e3a14b)
+    - crie a classe _SiteUserRoleRepository.java_. [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/end...t05/01#diff-514a954fc5ba52e64e9724d743e3a14b)
 
 6. Na package _com.example.project.service_, crie a classe _SiteUserService.java_. [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/end...t05/01#diff-ac9332ad34224eeba4d3794d1eac7a03)
 
