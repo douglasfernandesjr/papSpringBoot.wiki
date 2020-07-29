@@ -14,4 +14,4 @@
 9. [Unit Test](https://github.com/douglasfernandesjr/papSpringBoot/wiki/08_unittest)
 10. [Integration Test](https://github.com/douglasfernandesjr/papSpringBoot/wiki/09_integrationtest)
 ## 05 Spring Security
-11. [Unit Test](https://github.com/douglasfernandesjr/papSpringBoot/wiki/10_security)
+11. [Spring Security](https://github.com/douglasfernandesjr/papSpringBoot/wiki/10_security)
