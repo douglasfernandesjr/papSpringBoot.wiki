@@ -4,17 +4,24 @@
 
 **Somente se não fez isso antes**
 
+## Nota: Importante
+Este projeto foi criado com a versão 8 do Java.
+
+Muita coisa mudou deste que ele foi feito.
+
+É possível executar o tutorial usando versões mais atuais do Java, como o Java 11. 
+
 ### JDK
 
 Primeiro instale o JDK [Link para página de download](https://www.oracle.com/technetwork/pt/java/javase/downloads/jdk8-downloads-2133151.html)
 
-### Variáveis de Ambiente
+### Variáveis de Ambiente - Windows
 
 Este passo irá mudar dependendo do seu sistema operacional.
 
 Configure as seguintes variáveis de Ambiente:
-- JAVA_HOME : caminho para o jdk ( por exemplo : C:\Program Files\Java\jdk1.8.0_211)
-- JAVA_JRE : caminho para o jre ( por exemplo C:\Program Files\Java\jre1.8.0_211)
+- JAVA_HOME : caminho para o jdk ( por exemplo : C:\Program Files\Java\jdk1.8.0_211) ( mude jdk1.8.0_211 para a versão do seu PC)
+- JAVA_JRE : caminho para o jre ( por exemplo C:\Program Files\Java\jre1.8.0_211) ( mude jre1.8.0_211 para a versão do seu PC)
 - No Windows, também adicione no PATH: adicionar:
 %JAVA_JRE%\bin
 %JAVA_HOME%\bin
