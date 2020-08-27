@@ -10,6 +10,17 @@ Começamos este passo na branch [t02/01](https://github.com/douglasfernandesjr/p
 
 Inicialmente foi feita uma limpeza no código para tira arquivos necessários, e referências que não estavam sendo usada, para fazer as mesma alteraçoes veja a [DIFF com a branch anterior](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t7/p3...topicos/t8/p1)
 
+## Passo a Passo 0
+
+Na versão 2.3+ do spring boot, é necessário adicionar a seguinte depedência para usar a validação.
+
+```
+<dependency>
+  <groupId>org.springframework.boot</groupId>
+  <artifactId>spring-boot-starter-validation</artifactId>
+</dependency>
+```
+
 ## Passo a Passo 1
 
 Podemos utilizar as validações da package `javax.validation.constraints` nos nossos modelos de entradas, e para adicionar a validação simples no controller, somente será necessário adicionar a _annotation_ _@Valid_ no parametro de entrada. 
