@@ -21,6 +21,13 @@ Na versão 2.3+ do spring boot, é necessário adicionar a seguinte depedência 
 </dependency>
 ```
 
+Na versão 2.3+ do spring boot, para exibir as mensagens de erro de validação adicione a seguinte configuração no _application.properties_.
+
+```
+server.error.include-message: always
+server.error.include-binding-errors: always
+```
+
 ## Passo a Passo 1
 
 Podemos utilizar as validações da package `javax.validation.constraints` nos nossos modelos de entradas, e para adicionar a validação simples no controller, somente será necessário adicionar a _annotation_ _@Valid_ no parametro de entrada. 
@@ -39,9 +46,9 @@ Acessem [http://localhost:8080/swagger-ui.html](http://localhost:8080/swagger-ui
 ## Passo a Passo 2
 Agora vamos fazer um validador customizado, para validar o campo phone do cadastro.
 
-1. Criar a package: _com.example.demo.domain.validators_.
-2. Dentro da package _com.example.demo.domain.validators_, crie uma nova @interface _Phone_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t02/02...t02/03#diff-2055c3b0cce4b73b31c364f949421a5b).
-3. Dentro da package _com.example.demo.domain.validators_, crie uma nova classe _PhoneValidator_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t02/02...t02/03#diff-6b4a090c5d6b0564571a1abc4ec224d3).
+1. Criar a package: _com.example.project.domain.validators_.
+2. Dentro da package _com.example.project.domain.validators_, crie uma nova @interface _Phone_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t02/02...t02/03#diff-2055c3b0cce4b73b31c364f949421a5b).
+3. Dentro da package _com.example.project.domain.validators_, crie uma nova classe _PhoneValidator_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t02/02...t02/03#diff-6b4a090c5d6b0564571a1abc4ec224d3).
 4. Atualize o modelo _ClientCreateRequest_, para adicionar a nova validação. [DIFF](https://github.com/douglasfernandesjr/papSpringBoot/compare/t02/02...t02/03#diff-3717ec34495594a4ff00a297ef9a135b).
 
 Acessem [http://localhost:8080/swagger-ui.html](http://localhost:8080/swagger-ui.html), e tentem fazer uma requisição inválida.
