@@ -50,10 +50,10 @@ Mapeamento manual, não é algo fácil de ser fazer, nem legal. Para isso demos 
 2. Dentro da package _com.example.project.configuration_, vamos criar uma inicialização para o modelMapper.
 - Vamos criar o arquivo _MapperConfig_ [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t03/01...t03/02#diff-e8bc090f65f621760071aa7ea0ec37a3).
 3. Agora vamos criar o mapper para nossos modelos.
-- Criar a package: _com.example.demo.domain.mapper_.
+- Criar a package: _com.example.project.domain.mapper_.
 - Criar a classe _ClientMapper_ [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t03/01...t03/02#diff-5e847476040f274f36db737dc1fb09fa).
 4. Também vamos criar um Exception, para um alteração que vamos fazer no _ClientService_.
-- Criar a package: _com.example.demo.exception_.
+- Criar a package: _com.example.project.exception_.
 - Criar a classe _DataNotFoundException_ [Arquivo Final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t03/01...t03/02#diff-e727f7ba02ee5217b3c9e8bf0b191c04).
 5. Agora vamos alterar nosso codigo para usar as novas funcionalidades.
 - Atualizar o _ClientService_ [Diff](https://github.com/douglasfernandesjr/papSpringBoot/compare/t03/01...t03/02#diff-340b4bffdb4ca705d48b3b95a4a62b06).
