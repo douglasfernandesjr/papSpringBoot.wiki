@@ -15,9 +15,10 @@ Vamos configurar o H2 somente para as classes de teste.
 
 partir deste ponto, todas as alterações serão dentro da para _test_.
 
-3. Crie a package: _utils_, dentro o arquivo _IntegrationTestConfig.java_. [Arquivo](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/03...t04/04#diff-d0e4f0da601401cae80c2fddf6c59b65)
-4. Dentro da package: _com.example.project.controller_, crie o arquivo  _HelloWorldControllerIntTest.java_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/03...t04/04#diff-eecba108a2febcf5e15666477faeb017)
-5. Dentro da package: _com.example.project.controller_, crie o arquivo  _ClientControllerTestIntTest .java_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/03...t04/04#diff-d3d1582f7f6fc761967eebbd67f8d23d)
+3. Crie a package: _com.example.project.utils_, 
+4. Dentro da package: _com.example.project.utils_,  dentro o arquivo _IntegrationTestConfig.java_. [Arquivo](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/03...t04/04#diff-d0e4f0da601401cae80c2fddf6c59b65)
+5. Dentro da package: _com.example.project.controller_, crie o arquivo  _HelloWorldControllerIntTest.java_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/03...t04/04#diff-eecba108a2febcf5e15666477faeb017)
+6. Dentro da package: _com.example.project.controller_, crie o arquivo  _ClientControllerTestIntTest .java_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/compare/t04/03...t04/04#diff-d3d1582f7f6fc761967eebbd67f8d23d)
 
 Branch final [t04/03](https://github.com/douglasfernandesjr/papSpringBoot/tree/t04/03).
 
