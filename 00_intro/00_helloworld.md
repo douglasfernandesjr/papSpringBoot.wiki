@@ -38,6 +38,7 @@ Para o VSCode Algumas extensões necessárias:
 - Spring Initializr
 - Spring Boot Dashboard
 - Lombok Annotations Support for VS Code
+- Java Extension Pack
 - [Mais Informações](https://code.visualstudio.com/docs/java/java-spring-boot)
 
 
