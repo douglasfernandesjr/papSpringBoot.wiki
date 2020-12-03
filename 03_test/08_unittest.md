@@ -21,7 +21,7 @@ A proposta é testar de formar isolada cada classe que criamos, sem considerar s
 	</exclusions>
 ```
 
-Na versão 2.4+ no spring boot, adicione as seguintes linhas
+Na versão 2.4+ no spring boot, adicione as seguintes linhas no pom.xml, e as exclusões anteriores não são necessárias.
 ```
 <dependency>
     <groupId>org.junit.vintage</groupId>
