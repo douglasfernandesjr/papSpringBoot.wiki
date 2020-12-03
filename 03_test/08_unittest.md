@@ -21,6 +21,23 @@ A proposta é testar de formar isolada cada classe que criamos, sem considerar s
 	</exclusions>
 ```
 
+Na versão 2.4+ no spring boot, adicione as seguintes linhas
+```
+<dependency>
+    <groupId>org.junit.vintage</groupId>
+    <artifactId>junit-vintage-engine</artifactId>
+    <scope>test</scope>
+    <exclusions>
+        <exclusion>
+            <groupId>org.hamcrest</groupId>
+            <artifactId>hamcrest-core</artifactId>
+        </exclusion>
+    </exclusions>
+</dependency>
+```
+
+
+
 _Assim que der, atualizo o tutorial :/_
 
 
